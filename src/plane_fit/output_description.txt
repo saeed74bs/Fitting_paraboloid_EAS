@@ -1,0 +1,10 @@
+| Column | Description                          |
+| ------ | ------------------------------------ |
+| 1      | Estimated zenith angle (θ)           |
+| 2      | Estimated azimuth angle (φ)          |
+| 3      | True zenith angle (θ)                |
+| 4      | True azimuth angle (φ)               |
+| 5      | Zenith angle difference (Δθ)         |
+| 6      | Azimuth angle difference (Δφ)        |
+| 7      | Primary particle ID                  |
+| 8      | Primary particle energy              |

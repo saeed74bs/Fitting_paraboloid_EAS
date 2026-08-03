@@ -14,11 +14,15 @@ Fitting_paraboloid_EAS/
 ├── src/
 │   ├── paraboloid_fit/
 │   │   ├── Fortran source files
-│   │   └── list.txt
+│   │   ├── list.txt
+│   │   ├── output.ods
+│   │   └── output_description.txt
 │   │
 │   └── plane_fit/
 │       ├── Fortran source files
-│       └── list.txt
+│       ├── list.txt
+│       ├── output.ods
+│       └── output_description.txt
 │
 ├── sample_data/
 │   └── CORSIKA shower event files
@@ -59,6 +63,7 @@ The overall fitting procedure is illustrated in the following flowchart:
 
 <img src="result/figures/paraboloid_fitting_flowchart.png" width="70%">
 
+The fitting programs generate `output.ods` containing the estimated model parameters, reconstructed shower direction, and additional quantities used for further analysis. A detailed description of the output columns is available in `output_description.txt`.
 The comparison between the two reconstruction methods is performed using a large number of air shower events generated at different energies and zenith angles. Due to the large size of the complete simulation dataset, only five sample shower events are included in this repository for testing purposes.
 
 ## Results

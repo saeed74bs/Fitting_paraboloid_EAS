@@ -1,0 +1,12 @@
+| Column | Description                          |
+| ------ | ------------------------------------ |
+| 1      | Estimated zenith angle (θ)           |
+| 2      | Estimated azimuth angle (φ)          |
+| 3      | Paraboloid parameter f               |
+| 4      | Paraboloid parameter h               |
+| 5      | True zenith angle (θ)                |
+| 6      | True azimuth angle (φ)               |
+| 7      | Zenith angle difference (Δθ)         |
+| 8      | Azimuth angle difference (Δφ)        |
+| 9      | Primary particle ID                  |
+| 10     | Primary particle energy              |
