@@ -1,0 +1,7 @@
+/home/saeed/Desktop/Fitting_paraboloid_EAS/sample_data/CORSIKA_files
+/DAT000001
+/DAT000002
+/DAT000003
+/DAT000004
+/DAT000005
+
